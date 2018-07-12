@@ -6,7 +6,6 @@ Before you submit a pull request or commit to the repo, ensure the site renders 
 git clone git@github.com:BSidesPDX/bsidespdx.org.git
 cd bsidespdx.org
 bundle install
-<make edits to site>
 bundle exec jekyll serve --watch
 ```
 
