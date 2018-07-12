@@ -1,6 +1,6 @@
 # What
 
-The [BSidesPDX](https://bsidespdx.org) site is formatted fairly simplistically but here are the main directories to be concerned about.
+The [BSidesPDX](https://bsidespdx.org) site is formatted fairly simplistically but here are the main directories to be concerned about if you submit a PR or develop for it. 
 
 ## _posts
 
