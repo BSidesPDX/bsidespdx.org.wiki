@@ -9,4 +9,4 @@ bundle install
 bundle exec jekyll serve --watch
 ```
 
-This will render the Jekyll site on 127.0.0.1:4000 and will watch `bsidespdx.org` for any local changes. 
+This will render the Jekyll site on `127.0.0.1:4000` and will watch `bsidespdx.org` for any local changes. 
